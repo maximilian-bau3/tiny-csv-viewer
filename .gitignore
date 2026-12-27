@@ -1,0 +1,9 @@
+.DS_Store
+.idea/
+.pytest_cache/
+*.swp
+build/
+coverage/
+lazy-lock.json
+target/
+tmp/
